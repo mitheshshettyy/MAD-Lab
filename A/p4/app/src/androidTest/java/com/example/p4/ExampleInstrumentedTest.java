@@ -1,4 +1,4 @@
-package com.example.p4again;
+package com.example.p4;
 
 import android.content.Context;
 
@@ -21,6 +21,6 @@ public class ExampleInstrumentedTest {
     public void useAppContext() {
         // Context of the app under test.
         Context appContext = InstrumentationRegistry.getInstrumentation().getTargetContext();
-        assertEquals("com.example.p4again", appContext.getPackageName());
+        assertEquals("com.example.p4", appContext.getPackageName());
     }
 }

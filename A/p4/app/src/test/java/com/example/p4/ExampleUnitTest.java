@@ -1,4 +1,4 @@
-package com.example.p4again;
+package com.example.p4;
 
 import org.junit.Test;
 

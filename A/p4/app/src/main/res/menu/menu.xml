@@ -3,9 +3,9 @@
     xmlns:android="http://schemas.android.com/apk/res/android">
 
     <item
-        android:id="@+id/id1"
-        android:title="FirstActivity" />
+        android:id="@+id/first"
+        android:title="First Activity" />
     <item
-        android:id="@+id/id2"
-        android:title="SecondActivity" />
+        android:id="@+id/second"
+        android:title="Second Activity" />
 </menu>

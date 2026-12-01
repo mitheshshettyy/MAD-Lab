@@ -3,13 +3,13 @@ plugins {
 }
 
 android {
-    namespace = "com.example.p4again"
+    namespace = "com.example.p4"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.example.p4again"
+        applicationId = "com.example.p4"
         minSdk = 24
         targetSdk = 37
         versionCode = 1

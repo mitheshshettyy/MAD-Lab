@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "p4again"
+rootProject.name = "p4"
 include(":app")

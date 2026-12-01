@@ -1,4 +1,4 @@
-package com.example.p4again;
+package com.example.p4;
 
 import android.content.Intent;
 import android.os.Bundle;
@@ -13,18 +13,18 @@ import androidx.core.view.WindowInsetsCompat;
 
 public class MainActivity2 extends AppCompatActivity {
 
-    Button b;
+    Button first;
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         EdgeToEdge.enable(this);
         setContentView(R.layout.activity_main2);
-        b = findViewById(R.id.bt2);
+        first = findViewById(R.id.b1);
 
-        b.setOnClickListener(new View.OnClickListener() {
+        first.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                startActivity(new Intent(getApplicationContext(),MainActivity.class));
+                startActivity(new Intent(getApplicationContext(), MainActivity.class));
             }
         });
     }
